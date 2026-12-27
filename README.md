@@ -1,4 +1,6 @@
-# URDU-OCR-CNN
+<h1 align="center">
+  <img src="docs/assets/banner.svg" width="100%" alt="URDU-OCR-CNN — Draw or upload Urdu letters and digits">
+</h1>
 
 <p align="center">
 
