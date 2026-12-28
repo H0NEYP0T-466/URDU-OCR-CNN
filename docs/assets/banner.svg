@@ -1,10 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="t d"><title id="t">URDU-OCR-CNN</title><desc id="d">A large hand-shaped Urdu letter baa in deep green ink on warm handmade paper, with a reed pen and subtle geometric ornament.</desc>
-<defs><radialGradient id="bg" cx="27%" cy="46%" r="88%"><stop stop-color="#fff8df"/><stop offset=".65" stop-color="#f2e4c3"/><stop offset="1" stop-color="#d9c39b"/></radialGradient><linearGradient id="ink" x2=".9" y2="1"><stop stop-color="#0b4738"/><stop offset=".48" stop-color="#266e51"/><stop offset=".72" stop-color="#114737"/><stop offset="1" stop-color="#071f1c"/></linearGradient><linearGradient id="reed" x2="1" y2=".3"><stop stop-color="#6c4729"/><stop offset=".29" stop-color="#d5a45b"/><stop offset=".51" stop-color="#f2d798"/><stop offset=".8" stop-color="#aa713c"/><stop offset="1" stop-color="#5c3b24"/></linearGradient><pattern id="edge" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M20 0 40 20 20 40 0 20Z M20 10 30 20 20 30 10 20Z" fill="none" stroke="#577e61" stroke-opacity=".26" stroke-width="1"/></pattern><clipPath id="r"><rect width="1200" height="320" rx="20"/></clipPath></defs>
-<g clip-path="url(#r)"><rect width="1200" height="320" fill="url(#bg)"/><rect x="0" y="0" width="1200" height="26" fill="url(#edge)"/><rect x="0" y="294" width="1200" height="26" fill="url(#edge)"/><path d="M20 29h1160M20 291h1160" stroke="#9f8557" stroke-width="1" opacity=".5"/>
-<g opacity=".22" fill="none" stroke="#9b996b"><circle cx="285" cy="151" r="130"/><circle cx="285" cy="151" r="119"/><path d="M285 23 413 151 285 279 157 151Z"/></g>
-<path d="M136 100Q106 161 158 183Q225 219 360 190Q436 174 445 112L465 96Q483 164 423 198Q369 236 230 239Q97 231 106 162Q111 124 136 100Z" fill="#173e31" opacity=".14" transform="translate(3 5)"/>
-<path d="M136 100Q106 161 158 183Q225 219 360 190Q436 174 445 112L465 96Q483 164 423 198Q369 236 230 239Q97 231 106 162Q111 124 136 100Z" fill="url(#ink)"/>
-<path d="M144 114Q123 153 154 176Q213 211 349 187Q415 175 435 146" fill="none" stroke="#b7c7a0" stroke-width="2" opacity=".28"/>
-<path d="M282 252l17-13 15 17-18 15Z" fill="#153f31"/>
-<g transform="translate(445 84) rotate(38)"><path d="M-8-88Q1-100 9-88L8 67-2 101-9 67Z" fill="url(#reed)" stroke="#947041" stroke-width="1"/><path d="M-9 67 8 67-2 101-10 96Z" fill="#174235"/><path d="M-3 68-3 98" stroke="#071b16" stroke-width="1.5"/><path d="M-5-79V60" stroke="#f4dda2" stroke-width="2.2" opacity=".77"/></g>
-<g font-family="Arial,Helvetica,sans-serif"><text x="552" y="149" font-size="68" font-weight="900" letter-spacing="-3" fill="#164b3b">URDU-OCR</text><text x="555" y="215" font-size="67" font-weight="900" letter-spacing="-2.5" fill="#2b7858">CNN</text><text x="558" y="254" font-size="24" fill="#554a33">Recognize the letters you write.</text></g></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-labelledby="t d">
+  <title id="t">URDU-OCR-CNN</title>
+  <desc id="d">Handwritten Urdu pe on ruled paper is recognized as پ.</desc>
+  <defs>
+    <pattern id="paper" width="1200" height="48" patternUnits="userSpaceOnUse">
+      <path d="M0 0H1200" stroke="#d1ddcc" stroke-width="2"/>
+    </pattern>
+  </defs>
+  <path fill="#fff7df" d="M0 0h1200v300H0z"/>
+  <path fill="url(#paper)" d="M0 0h1200v300H0z"/>
+  <path stroke="#e69581" stroke-width="2" d="M39 0V300M45 0V300"/>
+  <g fill="#10473f" font-family="Arial, sans-serif">
+    <text x="80" y="141" font-weight="bold" font-size="72" letter-spacing="-3">URDU-OCR-CNN</text>
+    <text x="84" y="199" font-size="31">Handwritten letters and digits</text>
+  </g>
+  <g transform="rotate(-7 777 150)" fill="#184a96">
+    <path d="M683 110Q649 192 760 181Q865 174 873 143Q878 112 855 79L847 102L863 140Q814 164 730 162Q670 161 683 110"/>
+    <path d="M741 201l11-11 13 10-10 13zM771 199l11-12 14 11-11 13zM758 221l11-11 13 10-11 13z"/>
+  </g>
+  <path d="M665 91V58h33M855 58h33v33M665 209v33h33M855 242h33v-33M901 150h48l-17-17m17 17-17 17" fill="none" stroke="#da623b" stroke-width="6"/>
+  <rect x="980" y="57" width="180" height="186" rx="30" fill="#10473f"/>
+  <g fill="#fffae9">
+    <path d="M1007 116q-5 44 58 44 86 0 60-65l-10 15 5 23q-110 29-108-22z"/>
+    <path d="M1047 178l10-10 10 10-10 10zM1073 178l10-10 10 10-10 10zM1060 197l10-10 10 10-10 10z"/>
+  </g>
+</svg>
